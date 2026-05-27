@@ -1,0 +1,69 @@
+# ─── Secrets — never commit ───────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env.secret
+*.key
+*.pem
+*.keystore
+*.jks
+
+# ─── Bundled MariaDB (435 MB, not source code) ────────────────────
+.mariadb/
+
+# ─── Node ─────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnp.*
+
+# ─── Build outputs ────────────────────────────────────────────────
+backend/dist/
+backend/uploads/
+app/dist/
+app/dist-ssr/
+
+# ─── Capacitor / Android build outputs ────────────────────────────
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/app/release/
+app/android/local.properties
+app/android/captures/
+app/android/.idea/
+app/android/.cxx/
+
+# ─── Logs ─────────────────────────────────────────────────────────
+*.log
+backend.log
+backend.err.log
+app.log
+app.err.log
+server.log
+server.err.log
+
+# ─── IDE & OS ─────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Coverage & cache ─────────────────────────────────────────────
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.cache/
+
+# ─── Misc ─────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.tgz
